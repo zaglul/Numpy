@@ -1,4 +1,4 @@
-hypothesis==6.152.1
-pytest==9.0.3
+hypothesis==6.165.3
+pytest==9.1.1
 tzdata
 pytest-xdist
